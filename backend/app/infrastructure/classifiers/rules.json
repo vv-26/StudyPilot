@@ -1,0 +1,7 @@
+{
+  "Algorithms": ["algorithm", "sorting", "searching", "complexity", "recursion", "dynamic", "programming", "greedy"],
+  "Data Structures": ["array", "linked", "list", "stack", "queue", "tree", "graph", "heap", "hashing", "hash"],
+  "Operating Systems": ["process", "thread", "scheduling", "deadlock", "memory", "paging", "semaphore", "mutex", "kernel"],
+  "Databases": ["sql", "database", "normalization", "transaction", "query", "schema", "index", "join", "relational"],
+  "Networks": ["network", "protocol", "tcp", "ip", "routing", "packet", "osi", "socket", "dns", "ethernet"]
+}
